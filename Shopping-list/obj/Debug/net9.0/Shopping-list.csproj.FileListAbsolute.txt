@@ -1,0 +1,14 @@
+C:\Users\tyash\Desktop\Shopping-list\Shopping-list\bin\Debug\net9.0\Shopping-list.exe
+C:\Users\tyash\Desktop\Shopping-list\Shopping-list\bin\Debug\net9.0\Shopping-list.deps.json
+C:\Users\tyash\Desktop\Shopping-list\Shopping-list\bin\Debug\net9.0\Shopping-list.runtimeconfig.json
+C:\Users\tyash\Desktop\Shopping-list\Shopping-list\bin\Debug\net9.0\Shopping-list.dll
+C:\Users\tyash\Desktop\Shopping-list\Shopping-list\bin\Debug\net9.0\Shopping-list.pdb
+C:\Users\tyash\Desktop\Shopping-list\Shopping-list\obj\Debug\net9.0\Shopping-list.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tyash\Desktop\Shopping-list\Shopping-list\obj\Debug\net9.0\Shopping-list.AssemblyInfoInputs.cache
+C:\Users\tyash\Desktop\Shopping-list\Shopping-list\obj\Debug\net9.0\Shopping-list.AssemblyInfo.cs
+C:\Users\tyash\Desktop\Shopping-list\Shopping-list\obj\Debug\net9.0\Shopping-list.csproj.CoreCompileInputs.cache
+C:\Users\tyash\Desktop\Shopping-list\Shopping-list\obj\Debug\net9.0\Shopping-list.dll
+C:\Users\tyash\Desktop\Shopping-list\Shopping-list\obj\Debug\net9.0\refint\Shopping-list.dll
+C:\Users\tyash\Desktop\Shopping-list\Shopping-list\obj\Debug\net9.0\Shopping-list.pdb
+C:\Users\tyash\Desktop\Shopping-list\Shopping-list\obj\Debug\net9.0\Shopping-list.genruntimeconfig.cache
+C:\Users\tyash\Desktop\Shopping-list\Shopping-list\obj\Debug\net9.0\ref\Shopping-list.dll
